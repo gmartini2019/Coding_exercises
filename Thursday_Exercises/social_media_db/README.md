@@ -1,0 +1,1 @@
+# Simple Social-Media mock database structure. It uses both SQL and Neo4j. The project simulates a simple database migration, from SQL to graph based.

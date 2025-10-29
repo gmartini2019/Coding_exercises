@@ -1,0 +1,1 @@
+# Simple project for a internet search API. Uses an llm to proofread and enhance the efficacy of your query, and Tavoly to access the internet.

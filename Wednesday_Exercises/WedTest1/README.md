@@ -1,0 +1,1 @@
+# Simple project where one creates a framework where books can be searched on. The system uses local embedding models and a local chroma db. 
